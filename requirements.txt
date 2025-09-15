@@ -1,0 +1,38 @@
+# Core Framework
+streamlit
+
+# LangChain and LangGraph
+langchain
+langchain-core
+langchain-groq
+langchain-community
+langgraph
+
+# Database Connections
+mysql-connector-python
+
+
+# Data Processing
+pandas
+numpy
+
+# PDF Generation
+reportlab
+
+# Excel Export
+xlsxwriter
+openpyxl
+
+# Environment Variables
+python-dotenv
+
+# HTTP Requests
+requests
+
+# Search Tool
+duckduckgo-search
+
+# Additional utilities
+typing-extensions
+uuid
+
